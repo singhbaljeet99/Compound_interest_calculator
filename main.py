@@ -1,19 +1,21 @@
 #Compound interest calculator
 
+#Variables
 principle = 0
 rate = 0
 time = 0
 
+#Input for principle
 while principle <= 0:
     principle = float(input("Enter the principle amount: "))
     if principle <= 0:
         print("The principle amount cannot be less than or equal to zero.")
-
+#Input for rate
 while rate <= 0:
     rate = float(input("Enter the rate amount: "))
     if rate <= 0:
         print("The rate amount cannot be less than or equal to zero.")
-
+#Input for time
 while time <= 0:
     time = int(input("Enter the time amount: "))
     if time <= 0:
